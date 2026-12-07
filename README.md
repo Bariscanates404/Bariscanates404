@@ -5,6 +5,10 @@
 
 ### Hi, I'm Barış 👋
 
+### 📊 2026 in numbers
+**12,523 contributions** · active on **309 of 341 days** · **134-day** longest streak · busiest day **507** (Nov 25)
+Most of it in private repos, and most commits made by Claude Code agents running inside my own harness.
+
 Software engineer in Tokyo. For the last year and a half I have worked full-time on **AI-assisted and agentic
 development**: the harness around a coding agent, meaning what it knows before it edits, what it asks a person, and what
 it keeps for the next run.
